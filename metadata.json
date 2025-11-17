@@ -1,0 +1,5 @@
+{
+  "name": "Trinity Architecture Visualizer",
+  "description": "An interactive web application to visualize the structure and components of the Trinity Architecture, including its Sensorium, Cortex, and Effectors domains.",
+  "requestFramePermissions": []
+}
